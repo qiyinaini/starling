@@ -188,7 +188,7 @@ fn report_missing(text: &str) {
     let mut guard = SEEN.lock().unwrap();
     let set = guard.get_or_insert_with(Default::default);
     if text.len() >= 2 && set.insert(text.to_owned()) {
-        log::warn!("i18n_missing: {text:?}");
+        eprintln!("i18n_missing: {text:?}");
     }
 }
 
