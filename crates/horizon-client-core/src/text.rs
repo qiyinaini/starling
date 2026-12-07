@@ -345,7 +345,7 @@ impl Text {
         Self::default()
     }
     pub fn literal(s: impl Into<String>) -> Self {
-        let text = s.into();
+        let text = crate::i18n_zh::tr(&s.into()).to_string();
         if text.is_empty() {
             return Self {
                 source: Some(json!({"text":""}).into()),

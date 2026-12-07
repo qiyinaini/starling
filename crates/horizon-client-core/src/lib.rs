@@ -24,7 +24,7 @@ pub mod scoreboard;
 pub mod snbt;
 pub mod sound_source;
 pub mod suggestion;
-pub mod i18n_zh
+pub mod i18n_zh;
 pub mod text;
 pub mod uuid;
 pub mod who;
